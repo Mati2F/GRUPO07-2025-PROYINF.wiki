@@ -1,1 +1,1 @@
-algo
+--Aqui solo va la imagen del modelo de dominio--
