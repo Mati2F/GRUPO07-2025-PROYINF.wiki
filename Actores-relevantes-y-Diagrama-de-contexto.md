@@ -1,7 +1,9 @@
 --Aqui va la imagen del diagrama--
 
 Actores relevantes:
-* 1
+* Administrador
+* Usuarios
+* Bibliotecologas
 
 Supuestos:
 * 1
