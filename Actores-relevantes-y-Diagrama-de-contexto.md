@@ -1,4 +1,4 @@
---Aqui va la imagen del diagrama--
+![aaa](C:\Users\matia\OneDrive\Documentos\Escritorio)
 
 Actores relevantes:
 * Administrador
