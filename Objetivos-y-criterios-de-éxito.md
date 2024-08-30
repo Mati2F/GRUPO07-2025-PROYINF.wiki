@@ -5,6 +5,6 @@ Los objetivos de este proyecto son:
 
 Los criterios de éxito serán:
 
-* 1
+* Crear eficientemente un boletín con IA generativa, siguiendo el formato estándar utilizado en la página.
 * 2
 * 3
