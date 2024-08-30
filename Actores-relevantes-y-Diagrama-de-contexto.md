@@ -1,4 +1,4 @@
-![silly](https://i.redd.it/silly-gatito-v0-lpulybdqceva1.jpg?width=1080&format=pjpg&auto=webp&s=1229c594f75c37cc66a267a6d092a7396bbd4d9e)
+![a](https://tr.rbxcdn.com/30DAY-Avatar-DB6DA92D06F76590AF0D9989D9BCB296-Png/420/420/Avatar/Png/noFilter)
 
 Actores relevantes:
 * Administrador
