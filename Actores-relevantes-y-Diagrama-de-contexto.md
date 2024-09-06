@@ -1,4 +1,4 @@
-![diagrama de contexto](https://raw.githubusercontent.com/Mati2F/GRUPO02-2024-PROYINF/main/DiagramaContexto.png)
+![diagrama de contexto](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/diagramacontexto.png)
 
 Actores relevantes:
 * Administrador
