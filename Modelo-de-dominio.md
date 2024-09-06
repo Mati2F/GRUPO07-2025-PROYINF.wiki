@@ -1,1 +1,1 @@
-![modelo de dominio](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/modelodominio.png)
+![modelo de dominio](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/modelodominio.png)
