@@ -1,2 +1,1 @@
 ![expansion de dominio](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/modelodominio.png)![a](https://tr.rbxcdn.com/30DAY-Avatar-DB6DA92D06F76590AF0D9989D9BCB296-Png/420/420/Avatar/Png/noFilter)
---Aqui solo va la imagen del modelo de dominio--
