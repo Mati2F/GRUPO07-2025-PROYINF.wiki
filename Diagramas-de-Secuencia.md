@@ -5,3 +5,4 @@
 ![HU 2](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/HU2.png)
 
 ## Diagrama de Secuencia HU 3:
+![HU 3](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/HU3.png)
