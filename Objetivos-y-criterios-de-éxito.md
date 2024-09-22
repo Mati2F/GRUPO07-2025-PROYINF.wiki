@@ -4,6 +4,6 @@ Los objetivos de este proyecto son:
 
 Los criterios de éxito serán:
 
-* Crear eficientemente un boletín con IA generativa, siguiendo el formato estándar utilizado en la página.
+* Tener una pagina web con una sección para usuarios y otra para administradores, donde en la parte usuaria se tenga implementado una IA capaz de analizar las fuentes de información y generar boletines.
 * Administrar las fuentes de información, ordenarlas y clasificarlas, recuperando información textual de distinta naturaleza: normativas, legislaciones, informes sectoriales y de mercado, patentes, eventos y seminarios.
 * Gestionar los contenidos a través de un sistema jerárquico de clasificación.
