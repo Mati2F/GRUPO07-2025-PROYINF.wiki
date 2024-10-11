@@ -7,4 +7,4 @@ El diagrama corresponde a la primera historia de usuario; En ella se expone la n
 <img src="https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/HU2.png" width="500"></img>
 
 ## Diagrama de Secuencia HU 3:
-![HU 3](https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/HU3.png)
+<img src="https://github.com/Mati2F/GRUPO02-2024-PROYINF/blob/main/docs/HU3.png" width="500"></img>
