@@ -4,8 +4,11 @@
 
 <p> Para lograr lo anterior se seguirá un procedimiento sistemático de postulación de objetivos y criterios de éxito, los cuales se irán progresando a través de distintas herramientas de modelamiento como lo son los diagramas de contexto, modelo de dominio, diagramas de secuencia, etc e historias de usuario, para poder entender el punto de vista del cliente. Junto con ello se iran implementando las distintas propuestas planteadas en el trabajo a través de 5 hitos en fechas distintas. </p>
 
-Los elementos trabajados son los siguientes:
+
+## Hito 1:
 * [Objetivos y criterios de éxito](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
 * [Actores relevantes y Diagrama de contexto](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
+
+## Hito 2:
 * [Diagramas de Secuencia](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Diagramas-de-Secuencia)
