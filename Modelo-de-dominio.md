@@ -10,3 +10,13 @@
 * Bibliotecologas(Nombre)
 * Usuario()
 * Boletines(Nombre, Categoria, FechaPublicacion)
+
+## Asociaciones:
+* El ministerio de agricultura crea uno o muchos requerimientos.
+* Uno o muchos requerimientos son recibidos por el administrador.
+* El administrador comienza el proceso de creación de uno o muchos borradores.
+* El administrador crea uno o muchos SuperUsuarios.
+* Una o muchas fuentes le entregan información a uno o muchos borradores.
+* Uno o muchos borradores son corregidos por uno o muchos SuperUsuarios.
+* El SuperUsuario es accedido por la bibliotecóloga.
+* Uno o muchos usuarios leen o descargan uno o muchos boletines.
