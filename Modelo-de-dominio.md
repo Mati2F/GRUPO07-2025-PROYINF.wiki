@@ -20,3 +20,6 @@
 * Uno o muchos borradores son corregidos por uno o muchos SuperUsuarios.
 * El SuperUsuario es accedido por la bibliotecóloga.
 * Uno o muchos usuarios leen o descargan uno o muchos boletines.
+
+## Consideraciones:
+* El administrador crea a los SuperUsuarios (usuarios con rol de administrador) para ser accedidos por las bibliotecólogas y que puedan modificar los boletines desde la página.
