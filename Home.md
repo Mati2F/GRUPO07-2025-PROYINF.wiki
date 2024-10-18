@@ -8,3 +8,4 @@
 
 ## Hito 3:
 * [Video Prototipo](https://drive.google.com/file/d/1EtC_WF4kiOtLoY_ELjVq_1wpYaKGM_up/view)
+* [front end](https://github.com/Mati2F/GRUPO02-2024-PROYINF/tree/main/frontend) y [back end](https://github.com/Mati2F/GRUPO02-2024-PROYINF/tree/main/Backend)
