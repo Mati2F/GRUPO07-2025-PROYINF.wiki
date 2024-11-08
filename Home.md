@@ -12,7 +12,7 @@
 * [front end](https://github.com/Mati2F/GRUPO02-2024-PROYINF/tree/main/frontend) y [back end](https://github.com/Mati2F/GRUPO02-2024-PROYINF/tree/main/Backend)
 
 ## Hito 4:
-* [Servicios]:(https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Servicios) 
+* [Servicios](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Servicios) 
 API: UserManagementAPI
 Base URL: localhost:/8081/admin
 Endpoints
