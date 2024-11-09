@@ -1,6 +1,6 @@
-* API: UserManagementAPI
-* Base URL: localhost:/8081/admin
-* Endpoints
+# **API: UserManagementAPI**
+
+## Base URL: localhost:/8081/admin
 
 ## Endpoints
 
