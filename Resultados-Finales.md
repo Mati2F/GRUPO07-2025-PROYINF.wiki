@@ -19,4 +19,4 @@ Se buscaba lograr un sistema eficiente que permitiera acelerar el proceso de rec
 
 [Video Final]()
 
-[Matriz de trazabilidad](https://usmcl-my.sharepoint.com/:x:/g/personal/constanza_hidalgo_usm_cl/EUQTOnTb31lNuhbsq4NCuP0BGT3l6YbJO_CXukILeaQSUA?e=HuoAgE)
+[Matriz de trazabilidad](https://usmcl-my.sharepoint.com/:x:/g/personal/constanza_hidalgo_usm_cl/EUQTOnTb31lNuhbsq4NCuP0BWM2O_fuoxsr-Z1YSFVJPWQ)
