@@ -1,6 +1,8 @@
 ### Aspectos Trabajados:
 * Implementar una API para crear/editar usuarios. (HU006)
 * Conectar base de datos con la página, permitiendo que los boletines puedan verse (HU002)
+* Crear usuarios y permitirles tener una contraseña generada aleatoriamente y solo de su conocimiento (HU007)
+* Impedir el acceso de un usuario sin rol a la sección privilegiada de VIGIFIA (HU007)
 
 ### Principales Funcionalidades:
 * Creación de la página completa, junto con la vista de los boletines (HU001)
