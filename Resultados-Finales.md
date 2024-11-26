@@ -15,6 +15,6 @@ Se buscaba lograr un sistema eficiente que permitiera acelerar el proceso de rec
 
 ### Puntos que afectaron al resultado
 * Tiempo para realizar el proyecto
-* Adaptabilidad a los lenguajes a utilizar
+* Adaptabilidad 
 
 [Video Final]()
