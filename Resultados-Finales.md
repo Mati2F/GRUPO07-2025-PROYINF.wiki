@@ -17,6 +17,6 @@ Se buscaba lograr un sistema eficiente que permitiera acelerar el proceso de rec
 * Tiempo para realizar el proyecto
 * Adaptabilidad 
 
-[Video Final]()
+[Video Final](https://drive.google.com/file/d/1sMieu6bjWdWjAjnOeu1bDyIVy7SCIDNR/view?usp=sharing)
 
 [Matriz de trazabilidad](https://usmcl-my.sharepoint.com/:x:/g/personal/constanza_hidalgo_usm_cl/EUQTOnTb31lNuhbsq4NCuP0BWM2O_fuoxsr-Z1YSFVJPWQ)
