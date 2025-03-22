@@ -19,4 +19,4 @@
 * [Resultados Finales](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Resultados-Finales)
 
 # INF225: Ingenieria de Software
-## Hito 1
+### Hito 1
