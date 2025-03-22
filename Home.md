@@ -21,5 +21,5 @@
 # INF225: Ingenieria de Software
 ### Hito 1
 * [Identificación del proyecto base](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Identificaci%C3%B3n-del-proyecto-base)
-* Autoevaluación SEMAT
-* Riesgos Identificados
+* [Autoevaluación SEMAT](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-SEMAT)
+* [Riesgos Identificados](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Riesgos-Identificados)
