@@ -20,3 +20,6 @@
 
 # INF225: Ingenieria de Software
 ### Hito 1
+* Identificación del proyecto base
+* Autoevaluación SEMAT
+* Riesgos Identificados
