@@ -9,5 +9,5 @@
 | Way of Working | Working Well | El desarrollo del proyecto sigue en pie |
 
 ## Los 2 Alphas Escogidos:
-* Software System , para alcanzar el siguiente estado investigaremos cuales son los riesgos técnicos asociados al proyecto.
-* Opportunity, para alcanzar el siguiente estado tambien debemos conocer los riesgos aceptados y manejados en el proyecto.      
+* **Software System**: Para alcanzar el siguiente estado investigaremos cuales son los riesgos técnicos asociados al proyecto.
+* **Opportunity**: Para alcanzar el siguiente estado tambien debemos conocer los riesgos aceptados y manejados en el proyecto.      
