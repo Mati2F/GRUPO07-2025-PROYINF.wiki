@@ -1,13 +1,13 @@
-| Alpha  | Estado del alpha |
+| Alpha  | Estado |
 | ------------- | ------------- |
 | Stakeholders  | In agreement |
-| Opportunity  |   |
-| Requirements |  |
-| Software System | |
-| Team |  |
-| Work | |
-| Way of Working | |
+| Opportunity  |  Value Established  |
+| Requirements |  Acceptable |
+| Software System | Architecture selected|
+| Team |  Performing |
+| Work | Started| 
+| Way of Working | Working well |
 
 ## Los 2 alphas escogidos:
-* el pepe
-* este sech
+* Software System
+* Opportunity
