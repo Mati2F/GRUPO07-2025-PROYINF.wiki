@@ -1,0 +1,2 @@
+Dada la nueva reunión con el cliente, se llegó a la conclusión de que no hay cambios sustanciales respecto a los objetivos y criterios de éxito propuestos originalmente, ni nuevos actores relevantes ni cambios en el proceso descrito.
+Por ello, se preserva el diagrama de contexto, modelo de dominio y toda la información utilizada previamente.
