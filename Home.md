@@ -25,3 +25,4 @@
 * [Riesgos Identificados](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Riesgos-Identificados)
 
 ### Hito 2
+* [Cambios Realizados](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/_new)
