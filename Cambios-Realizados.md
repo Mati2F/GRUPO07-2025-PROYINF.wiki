@@ -7,4 +7,4 @@ Dada la nueva reunión con el cliente, se llegó a la conclusión de que no hay 
 * Compartir los link a los boletines por redes sociales si es del agrado del usuario.
 * Administrar las fuentes de información, ordenarlas y clasificarlas, recuperando información textual de distinta naturaleza: normativas, legislaciones, informes sectoriales y de mercado, patentes, eventos y seminarios.
 
-<mark> Por ello, se preserva el diagrama de contexto, modelo de dominio y toda la información utilizada previamente. </mark>
+<mark> Por ello, se preservan los objetivos, el diagrama de contexto, modelo de dominio y toda la información utilizada previamente. </mark>
