@@ -14,6 +14,7 @@
 
 ### Hito 4:
 * [Servicios](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Servicios) 
+* [Planning Poker](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Planning-Poker)
 
 ### Hito 5:
 * [Resultados Finales](https://github.com/Mati2F/GRUPO02-2024-PROYINF/wiki/Resultados-Finales)
