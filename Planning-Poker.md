@@ -1,0 +1,2 @@
+Ocupamos una escala de puntaje del 1 al 10 y nuestro criterio de votación se basó en el esfuerzo, donde 1 significa que no se requiere mucha dedicación para completar la historia de usuario, y 10 indica la necesidad de invertir mucho tiempo en ello.
+[imagen o excel va aca, no cacho]
