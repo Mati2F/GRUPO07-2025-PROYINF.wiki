@@ -27,3 +27,8 @@
 ### Hito 2
 * [Cambios Realizados](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Cambios-Realizados)
 * [Planning Poker](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Planning-Poker)
+* [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/10)
+
+### Hito 3
+* [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/11)
+* [Casos de Prueba](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Casos-de-Prueba)
