@@ -30,5 +30,6 @@
 * [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/10)
 
 ### Hito 3
+* [Información Relevante](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Informaci%C3%B3n-Relevante)
 * [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/11)
 * [Casos de Prueba](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Casos-de-Prueba)
