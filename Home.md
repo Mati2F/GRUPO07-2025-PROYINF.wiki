@@ -28,9 +28,9 @@
 * [Cambios Realizados](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Cambios-Realizados)
 * [Planning Poker](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Planning-Poker)
 * [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/10)
+* [Proceso descrito por el cliente](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 
 ### Hito 3
-* [Proceso descrito por el cliente](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 * [Información Relevante](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Informaci%C3%B3n-Relevante)
 * [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/11)
 * [Casos de Prueba](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Casos-de-Prueba)
