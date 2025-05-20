@@ -34,3 +34,8 @@
 * [Información Relevante](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Informaci%C3%B3n-Relevante)
 * [Historia de Usuario Trabajada](https://github.com/Mati2F/GRUPO07-2025-PROYINF/issues/11)
 * [Casos de Prueba](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Casos-de-Prueba)
+
+### Hito 4
+* [Evaluación de la Arquitectura](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
+* [Concerns, Trade-Offs y Riesgos](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Concerns,-Trade%E2%80%90Offs-y-Riesgos)
+* [Iteración de las HU](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Iteraci%C3%B3n-de-las-HU)
