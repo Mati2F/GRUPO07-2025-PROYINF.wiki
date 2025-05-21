@@ -1,1 +1,3 @@
-sí
+El proyecto está basado en una arquitectura cliente-servidor. El cliente, implementado con React, se encarga de la interacción con el usuario, mientras que el servidor, desarrollado en Python usando FastAPI, responde a las solicitudes enviadas desde el cliente. Ambos componentes (frontend y backend) están desacoplados y se comunican por solicitudes HTTP a través de una API RESTful (GET, POST, DELETE, etc). 
+
+La base de datos utilizada es SQLServer y es compartida por todos los componentes, lo que aporta cierta estructura monolitica en ese aspecto.
