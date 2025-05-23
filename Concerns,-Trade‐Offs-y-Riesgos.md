@@ -42,7 +42,7 @@
     * Dificultad de gestionar usuarios no deseados.
 
 ##  3. Plantillas personalizables
-* **Atributo de calidad afectado:** Escalibilidad.
+* **Atributo de calidad afectado:** Escalabilidad.
 * **Descripción concern:** El cliente quiere que los boletines puedan generarse a partir de plantillas predefinidas, con la opción de personalización para adaptarse a los requerimientos.
 * **Impacto en la arquitectura**:
     * Es necesario tener funcionalidades para crear y editar plantillas. (CRUD)
