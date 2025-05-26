@@ -4,8 +4,8 @@
 * **Atributo de calidad afectado:** Interoperabilidad
 * **Descripción concern:** El cliente requiere que el sistema se conecte a fuentes de datos externas (dadas por él), para asi asegurarse de la calidad de la información.
 * **Impacto en la arquitectura**:
-    * Es necesario que el backend tenga la capacidad de realizar solicitudes HTTP a sitios webs externos, ya sea para consumir APIs o para obtener contenido HTML y aplicar técnicas de web scraping.
-    * Se necesita procesar la información obtenida para esctructurla según los requirimientos del boletin.
+    * Es necesario que el backend tenga la capacidad de realizar solicitudes HTTP a sitios webs externos, ya sea para consumir APIs o para obtener contenido HTML y aplicar técnicas de webscrapping.
+    * Se necesita procesar la información obtenida para estructurarla según los requerimientos del boletin.
     * Debe manejar posibles errores al intentar obtener la información.
 * **Estado actual:** 
     * Las fuentes no fueron dadas por el cliente
