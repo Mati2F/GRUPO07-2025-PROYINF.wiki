@@ -20,6 +20,6 @@ El código actual cumple con las funcionalidades definidas en las historias de u
 
 ## Rationale de las decisiones
 
-- Se adoptó una **arquitectura cliente-servidor desacoplada** para mejorar la mantenibilidad y escalabilidad del sistema.
+- Se adoptó una **arquitectura cliente-servidor** para mejorar la mantenibilidad y escalabilidad del sistema.
 - El uso de **URLs compartibles** permite integrar redes sociales sin sobrecargar el backend, facilitando su difusión.
 - La **centralización de los borradores** en una base de datos permite su reutilización futura, asegurando accesibilidad y eficiencia sin afectar el rendimiento.
