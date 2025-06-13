@@ -39,3 +39,9 @@
 * [Evaluación de la Arquitectura](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
 * [Concerns, Trade-Offs y Riesgos](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Concerns,-Trade%E2%80%90Offs-y-Riesgos)
 * [Iteración de las HU](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Iteraci%C3%B3n-de-las-HU)
+
+### Hito 5
+* [Inspección de Software Sonarqube](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Inspecci%C3%B3n-de-Software-Sonarqube)
+* [Mejoramiento de HU](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Mejoramiento-de-HU)
+* [Pruebas de carga con Apache JMeter](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Pruebas-de-carga-con-Apache-JMeter)
+* [Nuevo Planning Poker](https://github.com/Mati2F/GRUPO07-2025-PROYINF/wiki/Nuevo-Planning-Poker)
