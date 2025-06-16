@@ -3,6 +3,7 @@ Cabe mencionar que el atributo de calidad "Seguridad" tuvo 0 issues, por lo que 
 
 ## Recomendaciones para la mejora del código:
 Sonarqube nos mostró que no habian issues muy severos, teniendo severidades entre "Medium" y "Low", las cuales iban entre espacios ambiguos en el código, utilización de la palabra "class" cuando debía ocuparse "Classname", variables que no eran utilizadas, líneas comentadas, entre otros.
+![imagen](https://github.com/user-attachments/assets/17006166-40fd-45db-9c40-e476dd981238)
 
 ## Corrección de código:
 Dados los issues anteriores, las soluciones para ellos eran bastante sencillas, arreglando los espacios no uniformes entre bloques de código, cambiando las palabras class a Classname y eliminando las variables no utilizadas y líneas comentadas.
