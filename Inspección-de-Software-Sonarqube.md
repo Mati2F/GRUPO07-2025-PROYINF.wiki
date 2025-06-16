@@ -1,1 +1,1 @@
-a
+La inspección de código hecha antes y despues por Sonarqube se encuentra en el [siguiente enlace](https://github.com/Mati2F/GRUPO07-2025-PROYINF/tree/main/inspections)
