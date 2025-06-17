@@ -1,6 +1,6 @@
 ## Ingreso de múltiples usuarios por login:
 ### Caso 1
-Bajo una gran cantidad de personas haciendo login en la pagina, esta no debería tener problemas en los tiempos de respuestas. Para ello se puede ver que pasa si muchos usuarios ingresan al mismo tiempo en un periodo de 1 segundo. La cantidad de usuarios serían de aproximadamente 200, ya que es una cantidad de usuarios que normalmente entran a la pagina.
+Bajo una gran cantidad de personas haciendo login en la pagina, esta no debería tener problemas en los tiempos de respuestas. Para ello se puede ver qué pasa si muchos usuarios ingresan al mismo tiempo en un periodo de 1 segundo. La cantidad de usuarios serían de aproximadamente 200, ya que es la cantidad que normalmente entraría a la pagina.
 
 ## Múltiple solicitud de edición en los usuarios:
 ### Caso 2
@@ -12,7 +12,7 @@ Si 100 personas ingresan a la sección de boletines en un lapso de 1 segundo, la
 
 ## Caso de prueba utilizado: 
 
-Se a ejecutado el caso 3 para esta sección.
+Se ha ejecutado el caso 3 para esta sección.
 Según los datos obtenidos, se puede apreciar que hubieron fallos en la obtención de los boletines, habiendo fallos a la hora de entregar los datos por lo que no cumple con los resultados esperados, estas situaciones se pueden ver en la carpeta "loadtests/".
 
 La razón de los problemas detectados puede deberse a una sobre carga de request a la base de datos, en donde nuestro código pide una respuesta inmediata para entregar los boletines y al recibir solicitudes de manera constante en periodo de tiempo corto no logra atender todas las solicitudes que se piden. Por lo que es un punto a arreglar para el funcionamiento correcto del programa.
