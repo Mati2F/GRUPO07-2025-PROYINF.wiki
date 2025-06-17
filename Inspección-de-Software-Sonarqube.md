@@ -1,4 +1,4 @@
-La inspección de código hecha por primera vez por Sonarqube se encuentra en el [siguiente enlace](https://github.com/Mati2F/GRUPO07-2025-PROYINF/blob/main/inspections/sonarqube%20v1.png)
+La inspección de código hecha por primera vez por Sonarqube se encuentra en el [siguiente enlace](https://github.com/Mati2F/GRUPO07-2025-PROYINF/blob/main/inspections/sonarqube%20v1.png). \
 Cabe mencionar que el atributo de calidad "Seguridad" tuvo 0 issues, por lo que los atributos de calidad a trabajar fueron Reliability (Confiabilidad) y Maintainability (Mantenibilidad).
 
 ## Recomendaciones para la mejora del código:
@@ -10,4 +10,4 @@ Dados los issues anteriores, las soluciones para ellos eran bastante sencillas, 
 
 ## Resultados Re-inspeccionamiento:
 La inspección de código hecha por Sonarqube luego de haber realizado los cambios se encuentra en el [siguiente enlace](https://github.com/Mati2F/GRUPO07-2025-PROYINF/blob/main/inspections/sonarqube%20v2.png). \
-Se puede observar que se redujeron a 0 los issues de Reliability junto a los de Maintainability.
+Se puede observar que se redujeron a 0 los issues de Reliability y a 1 los de Maintainability.
