@@ -1,3 +1,5 @@
+Para acceder al gráfico del response time y las 3 imágenes que muestran las pruebas acceda al [siguiente enlace](https://github.com/Mati2F/GRUPO07-2025-PROYINF/tree/main/loadtests)
+
 ## Ingreso de múltiples usuarios por login:
 ### Caso 1
 Bajo una gran cantidad de personas haciendo login en la pagina, esta no debería tener problemas en los tiempos de respuestas. Para ello se puede ver qué pasa si muchos usuarios ingresan al mismo tiempo en un periodo de 1 segundo. La cantidad de usuarios serían de aproximadamente 200, ya que es la cantidad que normalmente entraría a la pagina.
