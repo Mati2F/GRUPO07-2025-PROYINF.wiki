@@ -1,5 +1,5 @@
 ### Escala de puntaje: 
-Fibonacci modificado, donde los puntajes son: 0 - 1 - 2 - 3 - 5 - 8 - 13 - 21 - 34 - 55 - 89
+Fibonacci, donde los puntajes son: 0 - 1 - 2 - 3 - 5 - 8 - 13 - 21 - 34 - 55 - 89
 
 ### Criterio de votación: 
 Esfuerzo necesario para realizar la historia de usuario, donde 0 significa que no se requiere dedicación para completar la historia de usuario, y 89 indica la necesidad de invertir mucho tiempo en ello.
